@@ -1,19 +1,19 @@
-build_all run 2026-12-27 09:41:44 UTC
+build_all run 2026-12-27 09:45:47 UTC
 
 files (mtime):
-  analysis_report.md                7500 bytes     236 s ago  09:37:48
-  analysis_report.pdf             545260 bytes     147 s ago  09:39:16
-  analysis_report.docx            582795 bytes     146 s ago  09:39:17
-  analysis_plots.png              215430 bytes     503 s ago  09:33:20
-  analysis_zoom.png               247367 bytes     496 s ago  09:33:28
-  analysis_43hz.png               101170 bytes     273 s ago  09:37:11
-  sonar_peaks.csv                  15758 bytes     170 s ago  09:38:53
-  magnetic_fft_peaks.csv            2161 bytes     173 s ago  09:38:51
-  peak_comparison.csv               1314 bytes     156 s ago  09:39:08
-  audit_report.md                   4257 bytes     312 s ago  09:36:32
-  README.md                         2460 bytes       3 s ago  09:41:41
-  build_log.txt                     1895 bytes      36 s ago  09:41:07
-  analysis_bundle.zip            3295877 bytes       3 s ago  09:41:41
+  analysis_report.md                7500 bytes     479 s ago  09:37:48
+  analysis_report.pdf             545260 bytes     391 s ago  09:39:16
+  analysis_report.docx            582795 bytes     390 s ago  09:39:17
+  analysis_plots.png              215430 bytes     747 s ago  09:33:20
+  analysis_zoom.png               247367 bytes     739 s ago  09:33:28
+  analysis_43hz.png               101170 bytes     517 s ago  09:37:11
+  sonar_peaks.csv                  15758 bytes     414 s ago  09:38:53
+  magnetic_fft_peaks.csv            2161 bytes     416 s ago  09:38:51
+  peak_comparison.csv               1314 bytes     399 s ago  09:39:08
+  audit_report.md                   4257 bytes     555 s ago  09:36:32
+  README.md                         2598 bytes       2 s ago  09:45:46
+  build_log.txt                     1895 bytes     244 s ago  09:41:44
+  analysis_bundle.zip            3295956 bytes       2 s ago  09:45:46
 
 staleness (output older than an input, transitive):
   none - every output is newer than its inputs
