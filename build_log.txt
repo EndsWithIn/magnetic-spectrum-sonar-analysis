@@ -1,0 +1,37 @@
+build_all run 2026-12-27 09:41:07 UTC
+
+files (mtime):
+  analysis_report.md                7500 bytes     199 s ago  09:37:48
+  analysis_report.pdf             545260 bytes     111 s ago  09:39:16
+  analysis_report.docx            582795 bytes     110 s ago  09:39:17
+  analysis_plots.png              215430 bytes     467 s ago  09:33:20
+  analysis_zoom.png               247367 bytes     459 s ago  09:33:28
+  analysis_43hz.png               101170 bytes     237 s ago  09:37:11
+  sonar_peaks.csv                  15758 bytes     134 s ago  09:38:53
+  magnetic_fft_peaks.csv            2161 bytes     136 s ago  09:38:51
+  peak_comparison.csv               1314 bytes     119 s ago  09:39:08
+  audit_report.md                   4257 bytes     275 s ago  09:36:32
+  README.md                         2078 bytes      13 s ago  09:40:55
+  build_log.txt                     1895 bytes      23 s ago  09:40:44
+  analysis_bundle.zip            3295699 bytes      13 s ago  09:40:55
+
+staleness (output older than an input, transitive):
+  none - every output is newer than its inputs
+
+build order (11 steps):
+  1. sonar_peaks              -> sonar_peaks.csv
+  2. magnetic_fft_peaks       -> magnetic_fft_peaks.csv
+  3. peak_comparison          -> peak_comparison.csv
+  4. analyze_spectra_sonar    -> analysis_plots.png, analysis_zoom.png
+  5. plot_43hz_band           -> analysis_43hz.png
+  6. report_to_pdf            -> analysis_report.pdf
+  7. report_docx_with_images  -> analysis_report.docx
+  8. build_all (writes the log; run again after any rebuild) -> build_log.txt
+  9. bundle_outputs           -> analysis_bundle.zip
+  10. verify_bundle            -> (no file output)
+  11. check_packed_log         -> (no file output)
+
+note: run this script before bundle_outputs so the packed build_log.txt is
+      the log of the same build; the bundle mtime shown above predates the repack.
+
+RESULT: PASS

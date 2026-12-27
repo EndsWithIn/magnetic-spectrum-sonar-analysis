@@ -1,0 +1,21 @@
+dataset,item,run_14,run_42
+Magnetic Spectrum,1,0.9102 Hz @ 26411,0.4913 Hz @ 54859
+Magnetic Spectrum,2,1.3776 Hz @ 17003,0.7861 Hz @ 34015
+Magnetic Spectrum,3,1.5744 Hz @ 15900,1.0072 Hz @ 25402
+Magnetic Spectrum,4,2.0418 Hz @ 11158,1.5231 Hz @ 14938
+Magnetic Spectrum,5,2.7799 Hz @ 6892,1.7442 Hz @ 11129
+Magnetic Spectrum,6,3.0505 Hz @ 6119,2.0390 Hz @ 9783
+
+Sonar,column,run_14,run_42
+Sonar,Crosscorrelation (a.u.),200.1 cm @ 0.736644,29.0 cm @ 0.233258
+Sonar,Normalized CC (a.u.),494.4 cm @ 2.05263,508.2 cm @ 0.531586
+Sonar,Crosscorrelation history 1 (a.u.),313.8 cm @ 0.651154,25.5 cm @ 0.43737
+Sonar,Normalized CC history 1 (a.u.),313.8 cm @ 2.04327,272.0 cm @ 0.774211
+Sonar,Crosscorrelation history 2 (a.u.),371.5 cm @ 0.947492,25.5 cm @ 0.191645
+Sonar,Normalized CC history 2 (a.u.),371.5 cm @ 3.52013,415.1 cm @ 0.225113
+Sonar,Crosscorrelation history 3 (a.u.),64.1 cm @ 0.598557,25.5 cm @ 0.162534
+Sonar,Normalized CC history 3 (a.u.),480.6 cm @ 2.81692,372.9 cm @ 0.455749
+Sonar,Crosscorrelation history 4 (a.u.),519.9 cm @ 0.79641,336.1 cm @ 0.260236
+Sonar,Normalized CC history 4 (a.u.),519.9 cm @ 4.14067,498.3 cm @ 1.09598
+Sonar,Crosscorrelation history 5 (a.u.),60.9 cm @ 0.91618,513.9 cm @ 0.196721
+Sonar,Normalized CC history 5 (a.u.),493.7 cm @ 3.82843,513.9 cm @ 1.01094
