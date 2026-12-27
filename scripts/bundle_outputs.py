@@ -2,6 +2,9 @@ import zipfile, os
 
 index_md = """# Analysis bundle - Magnetic Spectrum & Sonar (2026-12-25)
 
+Release v1.0 (report PDF and this bundle as downloads):
+https://github.com/EndsWithIn/magnetic-spectrum-sonar-analysis/releases/tag/v1.0
+
 Key findings are in `audit_report.md`: the two files of each pair are exports of ONE
 session (not two runs), the Sonar "Speed of sound" axis contradicts the distance axis,
 and the Magnetic 43.5 Hz line is real in the raw data and sits on the FFT bin grid.
